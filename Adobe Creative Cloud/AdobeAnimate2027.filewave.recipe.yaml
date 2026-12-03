@@ -5,7 +5,7 @@ MinimumVersion: 1.0.0
 Input:
   NAME: Adobe Animate 2027
   APP_NAME: Adobe Animate 2027/Adobe Animate 2027
-  APP_BUNDLE_ID: com.adobe.Animate-2027.application
+  APP_BUNDLE_ID: com.adobe.Adobe-Animate-2027.application
   APP_EDITION: '2027'
   ACTION_IF_RUNNING: skip
   KIOSK_DESCRIPTION: '- Jede Version von Animate muss bei Installation oder Deinstallation geschlossen sein.
