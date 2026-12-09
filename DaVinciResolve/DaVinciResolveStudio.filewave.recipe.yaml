@@ -8,7 +8,7 @@ Input:
   fw_name: DaVinci Resolve Studio
 
 Process:
-  - Processor: com.github.autopkg.filewave.FWTool/FileWaveImporter
+  - Processor: com.github.thohmann.processors/FileWaveImporter
     Arguments:
       fw_app_bundle_id: com.blackmagicdesign.DaVinciResolveStudio
       fw_app_version: "%version%"

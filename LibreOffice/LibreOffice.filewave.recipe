@@ -550,7 +550,7 @@ exit 0
 				<string>%pkg_path%</string>
 			</dict>
 			<key>Processor</key>
-			<string>com.github.autopkg.filewave.FWTool/FileWaveImporter</string>
+			<string>com.github.thohmann.processors/FileWaveImporter</string>
 		</dict>
 		<!-- Create install-only PKG (only installs if app not present) -->
 		<dict>
@@ -604,7 +604,7 @@ exit 0
 				<string>%pkg_path%</string>
 			</dict>
 			<key>Processor</key>
-			<string>com.github.autopkg.filewave.FWTool/FileWaveImporter</string>
+			<string>com.github.thohmann.processors/FileWaveImporter</string>
 		</dict>
 
 	</array>

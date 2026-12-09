@@ -79,7 +79,7 @@
 		</dict>
 		<dict>
 			<key>Processor</key>
-			<string>com.github.autopkg.filewave.FWTool/FileWaveImporter</string>
+			<string>com.github.thohmann.processors/FileWaveImporter</string>
 			<key>Arguments</key>
 			<dict>
 				<key>fw_app_bundle_id</key>

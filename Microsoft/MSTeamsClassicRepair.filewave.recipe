@@ -135,7 +135,7 @@ pkg_install
 				<string>/var/scripts/.fw_common/Microsoft/%NAME%</string>
 			</dict>
 			<key>Processor</key>
-			<string>com.github.autopkg.filewave.FWTool/FileWaveImporter</string>
+			<string>com.github.thohmann.processors/FileWaveImporter</string>
 		</dict>
 		<dict>
 			<key>Arguments</key>

@@ -59,7 +59,7 @@
 				<string>%RECIPE_CACHE_DIR%/Burn/Burn.localized/%NAME%.app</string>
 			</dict>
 			<key>Processor</key>
-			<string>com.github.autopkg.filewave.FWTool/FileWaveImporter</string>
+			<string>com.github.thohmann.processors/FileWaveImporter</string>
 		</dict>
 		<dict>
 			<key>Arguments</key>
